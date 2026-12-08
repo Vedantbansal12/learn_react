@@ -1,16 +1,18 @@
 import React from 'react'
+import { useState } from 'react'
 
 const App = () => {
 
-  function btnClicked(){
-    console.log('Hello');
+  const [num,setnum]=useState(10)
+  function changenum(){
+    setnum(20)
   }
-
 
 
   return (
     <div>
-      <button onClick={btnClicked}>Click</button>
+      <h2>value of num is{num}</h2>
+      <button onClick={changenum}>Click</button>
     </div>
   )
 }

@@ -1,0 +1,19 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'helvetica neue';
+}
+html,body{
+  height: 100%;
+  width:100%;
+  background-color: black;
+  color: aliceblue;
+}
+button ,input{
+  background-color: gray;
+  color: aliceblue;
+  padding: 10px;
+  font-size: 50px;
+
+}
